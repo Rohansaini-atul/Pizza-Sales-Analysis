@@ -17,4 +17,4 @@ An end-to-end SQL analysis project focused on extracting operational and financi
 * `pizza_sales_queries.sql`: Complete production SQL script.
 
 # Data modeling
-<img src="data modeling.png" alt="Data Modeling Schema">
+<img src="Data Modeling.png" alt="Data Modeling Schema">
